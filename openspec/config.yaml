@@ -4,6 +4,7 @@ context: |
   Language: ru
   All artifacts must be written in ru.
   Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+  Архивация change: дельту всегда синхронизировать в основные спеки перед архивом; вариант «без синхронизации» не предлагать (кроме sync-blocked с объяснением).
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
